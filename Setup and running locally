@@ -1,0 +1,7 @@
+# 1. Install dependencies
+npm init -y
+npm pkg set type="module"
+npm install express zod
+
+# 2. Start the server
+node books-server.js
